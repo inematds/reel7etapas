@@ -4,9 +4,9 @@ description: >-
   Ideia/texto de reel → reel 9:16 do Nei no modelo de 7 ETAPAS DE GATILHO (gancho → desejo → medo →
   facilidade → descoberta → benefício → comentário): avatar do Nei (estúdio HeyGen), uma imagem do
   Codex por etapa com movimento de câmera, manchete e destaque na palavra certa, legenda curta, fecho
-  "TUDO NO INEMA.CLUB · ou comenta <PALAVRA>"; portões de qualidade e publicação no bot + YouTube.
-  Gatilho: "/reel7etapas", "reel em 7 etapas", "modelo de gatilhos", "faz o reel com gatilhos", ou
-  um texto de reel com "comenta X" no fim.
+  com pergunta + "TUDO NO INEMA.CLUB"; portões de qualidade e publicação no bot + YouTube.
+  Gatilho: só "/reel7etapas" ou o nome reel7etapas. Pedido de "reel com gatilhos", "reel viral" ou
+  "reel em 7 etapas" vai para a skill r7ex (padrão atual).
 ---
 
 # reel7etapas — uma ideia vira o reel de 7 etapas
@@ -60,12 +60,11 @@ Só depois do plano: fala → avatar (novo, no estúdio, com `APROVADO_HEYGEN` d
 | 4 | Facilidade | Qual objeção faz desistir? Derrube. | não precisa ser programador |
 | 5 | Descoberta | Qual é a solução, com nome e verbos? | crie o seu próprio JARVIS |
 | 6 | Benefício | Como fica a vida depois? | um funcionário digital só seu |
-| 7 | Comentário | Onde está e qual ação pequena ela faz agora? | TUDO NO INEMA.CLUB · ou comenta JARVIS |
+| 7 | Comentário | Onde está e qual ação pequena ela faz agora? | "Qual tarefa você entregava primeiro?" · TUDO NO INEMA.CLUB |
 
 Regras de texto: resultado antes da tecnologia; uma tese por vídeo; sem jargão (IA, agente, LLM)
-antes da etapa 5. **Fecho padrão da fala (14/10):** "Tá tudo no inema ponto club. Quer o link? Me pede aqui nos
-comentários." — sem palavra-chave enquanto a resposta não for automatizada; no roteiro,
-`cta: {ancora: link, linha1: "quer o link?", palavra: "ME PEDE", linha2: "aqui nos comentários"}`.
+antes da etapa 5. **Fecho padrão da fala (inema-design D20, 12/11/2026):** uma pergunta de verdade sobre o tema + "Tá tudo no inema
+ponto club, grátis, direto na internet." Nunca pedir palavra nem link; no roteiro, sem `cta` (o cartão é opcional).
 **Gancho com conflito concreto** (uma cena que o dono de negócio reconhece, ex. "o cliente pede um desconto que
 ninguém aprovou; o agente aceita") e **sem promessa de perfeição** ("reduz erro", "sabe quando chamar você").
 **Cenário único:** as 6 cenas no mesmo lugar e com a mesma pessoa descrita igual em cada `cena`; mostrar a coisa
